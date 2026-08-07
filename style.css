@@ -69,3 +69,8 @@ main div{
 ::placeholder{
     color: white;
 }
+@media screen and (max-width: 701px){
+    main{
+        margin: 40px 30px;
+    }
+}
